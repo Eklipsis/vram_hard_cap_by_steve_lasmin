@@ -1,0 +1,20 @@
+[project]
+name = "vram-hard-cap-by-steve-lasmin"
+description = "Hard-caps PyTorch CUDA VRAM allocation in ComfyUI via torch.cuda.set_per_process_memory_fraction to keep heavy video models (like LTX-2.5) streaming smoothly under 16GB/12GB/8GB VRAM limits."
+version = "1.0.0"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Steve Lasmin", email = "real.eclipse@gmail.com" }
+]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Eklipsis/vram_hard_cap_by_steve_lasmin"
+Documentation = "https://github.com/Eklipsis/vram_hard_cap_by_steve_lasmin#readme"
+"Bug Tracker" = "https://github.com/Eklipsis/vram_hard_cap_by_steve_lasmin/issues"
+
+[tool.comfy]
+PublisherId = "stevelasmin4real"
+DisplayName = "VRAM Hard Cap (PyTorch) by_steve_lasmin"
+Icon = ""
+includes = ["web"]

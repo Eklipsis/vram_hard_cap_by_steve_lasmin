@@ -1,0 +1,2 @@
+# No extra external dependencies required.
+# Uses only Python standard library and PyTorch (already provided by ComfyUI).
